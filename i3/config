@@ -9,8 +9,8 @@ font pango:monospace 10
 exec --no-startup-id /home/vicky-404/Desktop/Projects/aalas-ka-hit/app.sh
 for_window [title="aalas-ka-hit.*"] floating enable
 
-default_border pixel 2
-default_floating_border pixel 2
+default_border pixel 0
+default_floating_border pixel 1
 
 # --- Autostart Applications ---
 # Start picom for blur, shadows, and animations
@@ -41,10 +41,11 @@ for_window [class="floating_lyrics"] floating enable, move position center, resi
 bindsym $mod+m exec kitty --class floating_lyrics -e sptlrx
 
 # --- Visuals (Gaps & Borders) ---
-gaps inner 5
-gaps outer 10
-default_border pixel 2
-default_floating_border pixel 2
+gaps inner 2
+gaps outer 1
+
+default_border pixel 0
+default_floating_border pixel 1
 
 # --- Core Keybindings ---
 # Terminal
