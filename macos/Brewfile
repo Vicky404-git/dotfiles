@@ -1,0 +1,22 @@
+tap "koekeishiya/formulae"
+tap "FelixKratz/formulae"
+
+# Core CLI & Editor
+brew "neovim"
+brew "yazi"
+brew "btop"
+brew "fastfetch"
+brew "tmux"
+brew "jq"
+brew "ripgrep"
+brew "fd"
+
+# Tiling & Borders
+brew "koekeishiya/formulae/yabai"
+brew "koekeishiya/formulae/skhd"
+brew "FelixKratz/formulae/borders"
+
+# GUI & Fonts
+cask "kitty"
+cask "raycast"
+cask "font-jetbrains-mono-nerd-font"

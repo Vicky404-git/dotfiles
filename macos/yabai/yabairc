@@ -1,0 +1,17 @@
+#!/usr/bin/env sh
+
+# Layout & Gaps (matched to i3/config)
+yabai -m config layout bsp
+yabai -m config top_padding    1
+yabai -m config bottom_padding 1
+yabai -m config left_padding   1
+yabai -m config right_padding  1
+yabai -m config window_gap     2
+
+# Focus follows mouse (optional)
+yabai -m config mouse_follows_focus off
+yabai -m config focus_follows_mouse autoraise
+
+# Float system dialogs
+yabai -m rule --add app="^System Settings$" manage=off
+yabai -m rule --add app="^Calculator$" manage=off
